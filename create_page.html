@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athar</title>
+    <link href="create_page.css" rel="stylesheet">
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td><a href="index.html#about"><h3 class="nav">About</h3></a></td>
+            <td><a href="index.html"><h2 class="nav">Athar</h2></a></td>
+            <td><a href="index.html#tickets"><h3 class="nav">Tickets</h3></a></td>
+        </tr>
+    </table>
+
+    <h2>Create Ticket</h2>
+    <form method="POST" action="backend.php">
+        <label>Name</label>
+        <input type="text" name="user_name" required>
+        <br>
+        <label>Whatsapp</label>
+        <input type="text" name="whatsapp" required>
+        <br>
+        <label>Lost item</label>
+        <input type="text" name="lost_item" required>
+        <br>
+        <label>Description</label>
+        <br>
+        <input type="text" name="description">
+        <br>
+        <input type="submit" name="Submit">
+
+    </form>
+</body>
+</html>

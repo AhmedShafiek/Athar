@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Top Navigation Table (matches index.html) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e3a8a;
+    border: none;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+    border: none;
+}
+
+td a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+td a:hover {
+    color: #93c5fd;
+}
+
+/* Ticket Form Card */
+form {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+label {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #1e3a8a;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    background-color: #0d9488;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #0f766e;
+}
+
+h2 {
+    color: #1e3a8a;
+    text-align: center;
+    text-decoration: solid;
+}
