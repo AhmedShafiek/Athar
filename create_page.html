@@ -16,7 +16,7 @@
     </table>
 
     <h2>Create Ticket</h2>
-    <form method="POST" action="backend.php">
+    <form method="POST" action="backend.php" enctype="multipart/form-data">
         <label>Name</label>
         <input type="text" name="user_name" required>
         <br>
@@ -30,8 +30,10 @@
         <br>
         <input type="text" name="description">
         <br>
+        <label>Item Image (optional)</label>
+        <input type="file" name="item_image" accept="image/*">
+        <br>
         <input type="submit" name="Submit">
-
     </form>
 </body>
 </html>

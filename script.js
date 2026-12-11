@@ -23,6 +23,16 @@ fetch("tickets.json", { cache: "no-store" })
             desc.textContent = ticket.description || "No description provided.";
             desc.style.margin = "0 0 5px 0";
 
+            card.append(title, desc);
+
+            if (ticket.image) {
+                const img = document.createElement("img");
+                img.src = ticket.image;
+                img.alt = ticket.lost_item;
+                img.className = "ticket-image";
+                card.appendChild(img);
+            }
+
             const contact = document.createElement("small");
             contact.textContent = `Owner: ${ticket.user_name} | WhatsApp: ${ticket.whatsapp}`;
             contact.style.display = "block";
@@ -50,7 +60,7 @@ fetch("tickets.json", { cache: "no-store" })
                 });
             });
 
-            card.append(title, desc, contact, deleteBtn);
+            card.append(contact, deleteBtn);
             container.appendChild(card);
         });
     })

@@ -63,3 +63,13 @@ button:hover {
     border: 1px solid #cbd5e1;
     border-radius: 5px;
 }
+
+/* Lost Item Image */
+.ticket-image {
+    display: block;
+    max-width: 100%;
+    max-height: 250px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #cbd5e1;
+}
